@@ -1,0 +1,703 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE yml_catalog SYSTEM "shops.dtd">
+<yml_catalog date="2026-12-05 02:06">
+  <shop>
+    <name>Родные камни</name>
+    <company>Родные камни</company>
+    <url>https://rodnyekamni.ru/</url>
+    <currencies><currency id="RUR" rate="1"/></currencies>
+    <categories><category id="1">Браслеты из натуральных камней</category><category id="2">Коллекционные минералы</category></categories>
+    <offers>
+    <offer id="labradorite" available="true">
+      <name>Лабрадорит полированный</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/collection.html</url>
+      <price>18888</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/labradorite.jpg?v=1</picture>
+      <description>Эффектный коллекционный образец лабрадорита свободной формы с выразительной природной иризацией.
+
+Главная особенность экземпляра — удивительная игра света, раскрывающаяся золотистыми, янтарными, изумрудными и насыщенными синими переливами. При изменении угла освещения поверхность словно оживает, открывая глубину цвета и неповторимый природный рисунок.
+
+Контраст тёмной породы с сияющими участками делает этот экземпляр настоящим произведением природы.
+
+Высота: 11 см; Ширина: 10 см; Толщина: 4 см; Вес: 813 г.
+
+Происхождение: Мадагаскар.</description>
+    </offer>
+    <offer id="labradorite-raw" available="true">
+      <name>Лабрадорит необработанный</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/collection.html</url>
+      <price>2500</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/labradorite-raw.jpg?v=1</picture>
+      <description>Натуральный лабрадорит в необработанной форме с характерной синей иризацией.
+
+На тёмной серо-графитовой поверхности при определённом освещении проявляются голубые, синие и бирюзовые переливы с небольшими золотистыми отблесками. Природные сколы, неровные грани и слоистая структура сохраняют естественный облик минерала.
+
+Длина: 8 см; Ширина: 3 см; Толщина: 3 см; Вес: 123 г.
+
+Происхождение: Мадагаскар.</description>
+    </offer>
+    <offer id="azurite-malachite" available="true">
+      <name>Азурит с малахитом</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/collection.html</url>
+      <price>5500</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/azurite-malachite.jpg?v=1</picture>
+      <description>Выразительный коллекционный образец с природными срастаниями минералов и богатой цветовой палитрой.
+
+Глубокие сине-фиолетовые участки предположительно азурита сочетаются с зеленоватыми включениями малахита и охристо-коричневыми образованиями оксидов железа. Неровная рельефная поверхность, естественные полости и кристаллические включения подчёркивают уникальность экземпляра.
+
+Длина: 9 см; Ширина: 7 см; Высота: 5 см; Вес: 365 г.
+
+Происхождение: Урал.</description>
+    </offer>
+    <offer id="polymineral-kz" available="true">
+      <name>Полиминеральная ассоциация</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/collection.html</url>
+      <price>11111</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/polymineral-kz.jpg?v=1</picture>
+      <description>Выразительный природный образец, объединяющий несколько минеральных образований в единой породе.
+
+Его поверхность отличается насыщенным золотисто-латунным металлическим блеском, контрастными тёмно-графитовыми участками и небольшими бирюзово-голубыми включениями. На обратной стороне присутствуют буровато-красные минеральные образования.
+
+Природные срастания, неоднородная фактура и сложное сочетание оттенков делают этот экземпляр уникальным свидетельством геологических процессов, происходивших в недрах Земли.
+
+Длина: 9 см; Ширина: 8 см; Высота: 6 см; Вес: 492 г.
+
+Происхождение: Казахстан.</description>
+    </offer>
+    <offer id="celestine" available="true">
+      <name>Целестин</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/collection.html</url>
+      <price>7500</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/celestine.jpg?v=1</picture>
+      <description>Уникальный природный образец целестина округлой, слегка овальной формы с открытой кристаллической полостью.
+
+Нежные небесно-голубые кристаллы создают удивительную игру света — от прозрачных ледяных оттенков до мягких серебристо-голубых переливов. Естественная неровность формы, природные включения и неповторимая структура делают этот экземпляр по-настоящему особенным.
+
+Большой диаметр: 7 см; Малый диаметр: 5 см; Вес: 361 г.
+
+Происхождение: Мадагаскар.</description>
+    </offer>
+    <offer id="rock-crystal" available="true">
+      <name>Горный хрусталь</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/collection.html</url>
+      <price>15500</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/rock-crystal.jpg?v=1</picture>
+      <description>Природная композиция из прозрачных кристаллов кварца с выразительным центральным кристаллом и множеством окружающих его кристаллических образований.
+
+Горный хрусталь — бесцветная прозрачная разновидность кварца. Его характерные особенности — стеклянный блеск, природная геометрия кристаллов и внутренние включения, создающие неповторимую игру света.
+
+Высота: 8 см; Ширина: 8 см; Глубина: 7 см; Вес: 269 г.
+
+Происхождение: Бразилия.</description>
+    </offer>
+    <offer id="quartz-calcite" available="true">
+      <name>Кварц с кальцитом (друза)</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/collection.html</url>
+      <price>14500</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/quartz-calcite.jpg?v=1</picture>
+      <description>Эффектная природная друза с многочисленными прозрачными и молочно-белыми кристаллами, образующими объёмную кристаллическую композицию.
+
+Кристаллы отличаются выразительной геометрией, стеклянным блеском и удивительной игрой света. В отдельных участках заметны белёсые, словно припорошённые тончайшей пудрой образования кальцита, придающие композиции особую нежность и глубину.
+
+Природные включения, прозрачные грани и молочные переливы делают каждый ракурс этого экземпляра неповторимым.
+
+Длина: 10 см; Ширина: 6 см; Вес: 617 г.
+
+Происхождение: Дальнегорск.</description>
+    </offer>
+    <offer id="clinochlore-seraphinite" available="true">
+      <name>Клинохлор (серафинит)</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/collection.html</url>
+      <price>3000</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/clinochlore-seraphinite.jpg?v=1</picture>
+      <description>Серафинит — декоративная разновидность клинохлора, известная глубоким зелёным цветом и серебристо-перламутровыми переливами.
+
+Особенность минерала — природные волокнистые и веерообразные узоры, напоминающие перья. При попадании света на поверхность проявляется характерное шелковистое сияние.
+
+Экземпляр представлен в естественной необработанной форме с выразительной слоистой структурой и природными гранями.
+
+Длина: 8 см; Ширина: 7 см; Толщина: 4 см; Вес: 268 г.
+
+Происхождение: Иркутская область.</description>
+    </offer>
+    <offer id="sphalerite" available="true">
+      <name>Сфалерит</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/collection.html</url>
+      <price>3000</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/sphalerite.jpg?v=1</picture>
+      <description>Натуральный сфалерит с выразительной кристаллической структурой и насыщенным тёмным цветом.
+
+Поверхность образца покрыта многочисленными кристаллами с характерным блеском. При попадании света проявляются графитовые, серебристые и тёмно-коричневые оттенки. Природные грани создают игру отражений, подчёркивая естественную красоту минерала.
+
+Экземпляр представлен в необработанной природной форме.
+
+Длина: 9 см; Ширина: 6 см; Высота: 5 см; Вес: 385 г.
+
+Происхождение: Дальнегорск.</description>
+    </offer>
+    <offer id="uvarovite" available="true">
+      <name>Уваровит</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/collection.html</url>
+      <price>2700</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/uvarovite.jpg?v=1</picture>
+      <description>Уваровит — редкий минерал группы гранатов, отличающийся насыщенным изумрудно-зелёным цветом.
+
+На поверхности тёмной природной породы расположены небольшие скопления ярко-зелёных кристаллов. При попадании света их многочисленные грани искрятся, создавая красивое природное сияние.
+
+Образец сохранил естественную форму и структуру.
+
+Длина: 4,5 см; Ширина: 5 см; Толщина: 1 см; Вес: 68 г.
+
+Происхождение: Россия.</description>
+    </offer>
+    <offer id="citrine" available="true">
+      <name>Цитрин</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/collection.html</url>
+      <price>5555</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/citrine.jpg?v=1</picture>
+      <description>Цитрин — золотисто-жёлтая разновидность кварца, которую часто называют камнем солнечного света.
+
+Этот экземпляр выполнен в форме шестигранного кристалла с заострённой вершиной. Его прозрачное тело наполнено внутренними включениями, тонкими линиями, облачными образованиями и золотистыми переливами.
+
+Особую выразительность камню придаёт сочетание прозрачных граней, тёплых медовых оттенков и сложного внутреннего рисунка, который раскрывается при разном освещении.
+
+Высота: 7 см; Основание: 4 × 3 см; Вес: 132 г.</description>
+    </offer>
+    <offer id="galena" available="true">
+      <name>Галенит</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/collection.html</url>
+      <price>1111</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/galena.jpg?v=1</picture>
+      <description>Галенит — природный минерал с выразительным металлическим блеском, один из главных источников свинца в земной коре.
+
+Этот экземпляр происходит из Белореченского месторождения на Северном Кавказе. На светлой природной породе расположены небольшие скопления галенита серебристо-свинцового цвета.
+
+Контраст светлой матрицы и тёмных металлических образований подчёркивает естественную красоту минерала. При попадании света галенит отражает его своими блестящими поверхностями, создавая характерные стальные переливы.
+
+Образец сохранил природную форму, структуру и особенности минералообразования.
+
+Длина: 5 см; Ширина: 5 см; Толщина: 2 см; Вес: 63 г.
+
+Происхождение: Северный Кавказ.</description>
+    </offer>
+    <offer id="almandine" available="true">
+      <name>Альмандин</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/collection.html</url>
+      <price>1888</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/almandine.jpg?v=1</picture>
+      <description>Природный коллекционный образец альмандина — железоалюминиевого граната с Кольского полуострова.
+
+Насыщенные бордово-красные и винные участки сочетаются с тёмными природными включениями и светлой слоистой породой. Контраст оттенков и фактур подчёркивает естественное строение экземпляра.
+
+Образец сохранил природную форму и неровности поверхности. Красно-винные оттенки особенно выразительно раскрываются при направленном освещении.
+
+Длина: 4,5 см; Ширина: 3 см; Высота: 2 см; Вес: 65 г.
+
+Происхождение: Кейвы, Кольский п-ов.</description>
+    </offer>
+    <offer id="staurolite" available="true">
+      <name>Ставролит — природный крест</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/collection.html</url>
+      <price>2777</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/staurolite.jpg?v=1</picture>
+      <description>Коллекционный образец ставролита с выразительным прямым крестом на светлой природной породе.
+
+Тёмно-коричневые кристаллы пересекаются практически под прямым углом. Дополнительные кристаллические включения по краям подчёркивают объём и сложный рельеф образца.
+
+Крест не вырезан человеком: его форма возникла естественным образом при формировании минерала. Образец сохранил природную структуру и особенности поверхности.
+
+Длина: 5 см; Ширина: 5 см; Высота: 4 см; Вес: 78 г.
+
+Происхождение: Кольский п-ов.</description>
+    </offer>
+    <offer id="galena-chalcopyrite-calcite" available="true">
+      <name>Галенит, халькопирит и кальцит</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/collection.html</url>
+      <price>2222</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/galena-chalcopyrite-calcite.jpg?v=1</picture>
+      <description>Природный полиминеральный образец из Дальнегорска, сочетающий серебристо-серые металлические образования, золотистые включения и белые полупрозрачные кристаллы.
+
+Предположительно, в его составе присутствуют галенит, халькопирит и кальцит. Контраст холодного металлического блеска, тёплых золотистых переливов и светлых кристаллов делает каждый ракурс выразительным.
+
+По описанию образца, белые участки проявляют красную флуоресценцию под ультрафиолетом. На представленном фото показан вид при обычном освещении. Образец сохранил естественную форму и сложный минеральный рельеф.
+
+Длина: 4 см; Ширина: 5 см; Высота: 2,5 см; Вес: 53 г.
+
+Происхождение: Дальнегорск.</description>
+    </offer>
+    <offer id="pyrite-golden-heart" available="true">
+      <name>Пирит «Золотое сердце»</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/collection.html</url>
+      <price>4555</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/pyrite-golden-heart.jpg?v=1</picture>
+      <description>Пирит в форме сердца. На поверхности видны золотистые кристаллические участки и характерный металлический блеск.
+
+Длина: 6 см; Ширина: 5 см; Высота: 2 см; Вес: 162 г.</description>
+    </offer>
+    <offer id="pyrite-golden-cluster" available="true">
+      <name>Пирит «Золотая друза»</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/collection.html</url>
+      <price>2988</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/pyrite-golden-cluster.jpg?v=1</picture>
+      <description>В этой друзе крупные кубические кристаллы соседствуют с россыпью мелких граней. При смене освещения проявляются новые детали её золотистой поверхности.
+
+Длина: 6 см; Ширина: 5 см; Высота: 2 см; Вес: 158 г.</description>
+    </offer>
+    <offer id="pyrite-calcite-natural-geometry" available="true">
+      <name>Пирит с кальцитом «Природная геометрия»</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/collection.html</url>
+      <price>3333</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/pyrite-calcite-natural-geometry.jpg?v=1</picture>
+      <description>Кубический облик образца подчёркивают ступенчатые грани пирита. Небольшие включения кальцита выделяются на золотистой металлической поверхности.
+
+Длина: 3 см; Ширина: 3 см; Высота: 2 см; Вес: 117 г.</description>
+    </offer>
+    <offer id="agate-quartz-geodes-sphere" available="true">
+      <name>Агат с кварцевыми жеодами «Сфера изобилия»</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/collection.html</url>
+      <price>8555</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/agate-quartz-geodes-sphere.jpg?v=2</picture>
+      <picture>https://rodnyekamni.ru/app/photos/agate-quartz-geodes-sphere-open-box.jpg?v=2</picture>
+      <picture>https://rodnyekamni.ru/app/photos/agate-quartz-geodes-sphere-brand-box.jpg?v=2</picture>
+      <description>На полированной поверхности видны природные полосы и переходы от кремового до коричневого. В открытых полостях сохранились кристаллы кварца: их зернистая поверхность заметно отличается от гладкого агата.
+
+Диаметр: 6,5 см; Вес: 363 г.</description>
+    </offer>
+    <offer id="rose-quartz-love-sphere" available="true">
+      <name>Розовый кварц «Сфера любви»</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/collection.html</url>
+      <price>7555</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/rose-quartz-love-sphere.jpg?v=2</picture>
+      <picture>https://rodnyekamni.ru/app/photos/rose-quartz-love-sphere-open-box.jpg?v=2</picture>
+      <picture>https://rodnyekamni.ru/app/photos/rose-quartz-love-sphere-brand-box.jpg?v=2</picture>
+      <description>В полупрозрачном розовом кварце видны облачные включения и плавные переходы оттенков. Полировка подчёркивает рисунок, который меняется при повороте сферы.
+
+Диаметр: 6 см; Вес: 368 г.</description>
+    </offer>
+    <offer id="seraphinite-sphere" available="true">
+      <name>Клинохлор (серафинит) «Коллекционная сфера»</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/collection.html</url>
+      <price>18888</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/seraphinite-sphere.jpg?v=2</picture>
+      <picture>https://rodnyekamni.ru/app/photos/seraphinite-sphere-open-box.jpg?v=2</picture>
+      <picture>https://rodnyekamni.ru/app/photos/seraphinite-sphere-brand-box.jpg?v=2</picture>
+      <description>На тёмно-зелёной поверхности серафинита видны светлые волокнистые узоры, напоминающие перья. При повороте сферы шелковистые переливы проступают на разных участках.
+
+Диаметр: 7,5 см; Вес: 417 г.</description>
+    </offer>
+    <offer id="serpentinite-sphere" available="true">
+      <name>Змеевик (серпентинит) — природный камень в форме шара</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/collection.html</url>
+      <price>1688</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/serpentinite-sphere.jpg</picture>
+      <description>Полированный шар оливкового оттенка с тёмными прожилками.
+
+Диаметр: 4 см; Вес: 84 г.
+
+Происхождение: Россия, Урал.</description>
+    </offer>
+    <offer id="tigers-eye-sphere" available="true">
+      <name>Тигровый глаз — природный камень в форме шара</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/collection.html</url>
+      <price>1555</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/tigers-eye-sphere.jpg</picture>
+      <description>Полированный шар с сине-графитовыми и золотисто-коричневыми переливами.
+
+Диаметр: 3 см; Вес: 38 г.</description>
+    </offer>
+    <offer id="rock-crystal-crystal-world" available="true">
+      <name>Горный хрусталь «Хрустальный мир»</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/collection.html</url>
+      <price>5555</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/rock-crystal-crystal-world.jpg</picture>
+      <description>Природная кварцевая друза с крупными и мелкими кристаллами. На свету отдельные грани дают радужные блики.
+
+Длина: 8 см; Ширина: 5 см; Высота: 5 см; Вес: 207 г.</description>
+    </offer>
+    <offer id="rock-crystal-rainbow-within" available="true">
+      <name>Горный хрусталь «Радуга внутри»</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/collection.html</url>
+      <price>3555</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/rock-crystal-rainbow-within.jpg</picture>
+      <description>Полированный многогранник свободной формы. На свету внутренние микротрещины дают радужные переливы.
+
+Длина: 6 см; Ширина: 4 см; Высота: 3 см; Вес: 74 г.</description>
+    </offer>
+    <offer id="bracelet-ledyanoe-siyanie" available="true">
+      <name>Браслет «Ледяное сияние»</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/bracelets.html</url>
+      <price>3963</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/bracelet-ledyanoe-siyanie.jpg</picture>
+      <description>Голубой кварц, хризопраз, розовая яшма и декоративные бусины. Нежное сочетание прозрачного льда, прохладной мяты и розовых оттенков.
+
+Браслет-талисман внутренней гармонии, ясности мыслей и обновления. Для тех, кто ценит лёгкость, красоту и умеет находить силу в своей нежности.
+
+Размер браслета подбирается индивидуально при оформлении заказа.</description>
+    </offer>
+    <offer id="bracelet-fioletovoe-svechenie" available="true">
+      <name>Браслет «Фиолетовое свечение»</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/bracelets.html</url>
+      <price>3963</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/bracelet-fioletovoe-svechenie.jpg</picture>
+      <description>Флюорит и аметист. Завораживающее сочетание глубоких фиолетовых оттенков и прозрачных кристаллов. Особенность флюорита — его способность светиться под ультрафиолетом, раскрывая скрытую красоту минерала.
+
+Браслет-талисман интуиции, вдохновения и внутренней силы. Для тех, кто чувствует больше, чем видят глаза.
+
+Размер браслета подбирается индивидуально при оформлении заказа.</description>
+    </offer>
+    <offer id="bracelet-nebesnaya-akvarel" available="true">
+      <name>Браслет «Небесная акварель»</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/bracelets.html</url>
+      <price>3963</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/bracelet-nebesnaya-akvarel.jpg</picture>
+      <description>Голубой кварц, цитрин, аквамарин и аметист. Нежная палитра небесных, сиреневых и золотистых оттенков, словно акварель, созданная самой природой.
+
+Браслет-талисман гармонии, вдохновения и исполнения желаний. Для тех, кто мечтает смело, доверяет своей интуиции и наполняет жизнь красотой.
+
+Размер браслета подбирается индивидуально при оформлении заказа.</description>
+    </offer>
+    <offer id="bracelet-yasny-vzor" available="true">
+      <name>Браслет «Ясный взор»</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/bracelets.html</url>
+      <price>3333</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/bracelet-yasny-vzor.jpg</picture>
+      <description>Яшма с халцедоном, авролит и соколиный глаз. Необычное сочетание природных узоров, глубоких оттенков и загадочных переливов.
+
+Браслет-талисман мудрости, проницательности и сильной интуиции. Для тех, кто стремится видеть суть вещей, замечать скрытые возможности и уверенно выбирать свой путь.
+
+Размер браслета подбирается индивидуально при оформлении заказа.</description>
+    </offer>
+    <offer id="bracelet-solnechnaya-rapsodiya" available="true">
+      <name>Браслет «Солнечная рапсодия»</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/bracelets.html</url>
+      <price>8888</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/bracelet-solnechnaya-rapsodiya.jpg</picture>
+      <description>Окаменевший янтарь, соколиный глаз, песочная яшма и яшма с халцедоном. Тёплое сияние древнего янтаря в сочетании с глубокими природными оттенками создаёт украшение с особым характером.
+
+Браслет-талисман изобилия, жизненной энергии и уверенности в себе. Для тех, кто стремится к процветанию, замечает новые возможности и выбирает свой путь к успеху.
+
+Размер браслета подбирается индивидуально при оформлении заказа.</description>
+    </offer>
+    <offer id="bracelet-vnutrenniy-svet" available="true">
+      <name>Браслет «Внутренний свет»</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/bracelets.html</url>
+      <price>6369</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/bracelet-vnutrenniy-svet.jpg</picture>
+      <description>Агат, янтарь, петерсит, лабрадорит и чароит. Удивительное сочетание редких минералов, в которых переплетаются солнечное тепло янтаря, загадочное сияние лабрадорита и глубина сибирского чароита.
+
+Браслет-талисман интуиции, внутренней силы и уверенности в себе. Для тех, кто доверяет своему внутреннему свету, видит возможности и смело следует за мечтой.
+
+Размер браслета подбирается индивидуально при оформлении заказа.</description>
+    </offer>
+    <offer id="bracelet-sila-vysshego-sveta" available="true">
+      <name>Браслет «Сила высшего света»</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/bracelets.html</url>
+      <price>9636</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/bracelet-sila-vysshego-sveta.jpg</picture>
+      <description>Сибирский чароит, королевский янтарь, солнечный янтарь. Благородное сочетание глубокого фиолетового и золотистого сияния, словно встреча солнечных лучей с таинственным ультрафиолетом.
+
+Браслет-талисман духовной силы, внутреннего света и преображения. Для тех, кто стремится к высоким целям, доверяет своей интуиции и раскрывает собственный потенциал.
+
+Размер браслета подбирается индивидуально при оформлении заказа.</description>
+    </offer>
+    <offer id="bracelet-kristalnaya-magiya" available="true">
+      <name>Браслет «Кристальная магия»</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/bracelets.html</url>
+      <price>4444</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/bracelet-kristalnaya-magiya.jpg</picture>
+      <description>Авролит, горный хрусталь, декоративные бусины и подвеска с сияющим фианитом. Нежные переливы природных минералов и сверкающая огранка создают ощущение чистоты, лёгкости и волшебства.
+
+Браслет-талисман ясности мыслей, гармонии и исполнения желаний. Для тех, кто доверяет своей интуиции и верит в силу собственных намерений.
+
+Размер браслета подбирается индивидуально при оформлении заказа.</description>
+    </offer>
+    <offer id="bracelet-muzhskaya-sila" available="true">
+      <name>Браслет «Мужская сила»</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/bracelets.html</url>
+      <price>2900</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/bracelet-muzhskaya-sila.jpg</picture>
+      <description>Бронзит и яшма с декоративными металлическими элементами. Благородное сочетание глубоких шоколадных оттенков, бронзового сияния и природных узоров.
+
+Мужской браслет-талисман стойкости, уверенности и внутренней силы. Для тех, кто твёрдо стоит на своём, принимает решения и уверенно движется к цели.
+
+Размер браслета подбирается индивидуально при оформлении заказа.</description>
+    </offer>
+    <offer id="bracelet-yantarnoe-siyanie" available="true">
+      <name>Браслет «Янтарное сияние»</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/bracelets.html</url>
+      <price>7557</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/bracelet-yantarnoe-siyanie.jpg</picture>
+      <description>Натуральный янтарь, ювелирная сталь и сверкающие фианиты. Благородное сочетание солнечного золота и холодного металлического блеска.
+
+Браслет-талисман изобилия, жизненной энергии и процветания. Для тех, кто выбирает яркую жизнь, уверенность в себе и собственный путь к успеху.
+
+Размер браслета подбирается индивидуально при оформлении заказа.</description>
+    </offer>
+    <offer id="bracelet-krylya-angela-serafinit" available="true">
+      <name>Браслет «Крылья ангела | Серафинит»</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/bracelets.html</url>
+      <price>8888</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/bracelet-krylya-angela-serafinit.jpg</picture>
+      <description>Редкий сибирский минерал, добываемый преимущественно в Прибайкалье. Его серебристые переливы напоминают крылья ангела. Ограниченность месторождений, природная красота узоров и сложность обработки делают серафинит особенно ценным.
+
+Браслет-талисман внутренней гармонии, защиты и душевного равновесия.
+
+Размер браслета подбирается индивидуально при оформлении заказа.</description>
+    </offer>
+    <offer id="bracelet-izumrudnoe-solntse" available="true">
+      <name>Браслет «Изумрудное солнце»</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/bracelets.html</url>
+      <price>3999</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/bracelet-izumrudnoe-solntse.jpg</picture>
+      <description>Гранёный зелёный агат 3 мм, натуральный янтарь и декоративные сердечки из латуни. Изумрудные оттенки агата сочетаются с медовыми и коньячными переливами янтаря.
+
+В традиционных представлениях зелёный агат связывают с равновесием, янтарь — с радостью, а сердечки символизируют любовь.
+
+Размер браслета подбирается индивидуально при оформлении заказа.</description>
+    </offer>
+    <offer id="amethyst" available="false">
+      <name>Аметист (друза)</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/collection.html</url>
+      <price>1900</price>
+      <count>0</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/amethyst.jpg?v=1</picture>
+      <description>Продан. Экземпляр недоступен для заказа.
+
+Натуральная друза аметиста с выразительными фиолетовыми кристаллами на светлом кварцевом основании.
+
+Кристаллы отличаются нежными сиреневыми и насыщенными фиолетовыми оттенками. При попадании света грани приобретают стеклянный блеск, раскрывая природную прозрачность и внутреннюю структуру минерала.
+
+Друза сохранила естественную форму и природную красоту кристаллического образования.
+
+Длина: 5 см; Ширина: 6 см; Высота: 4 см; Вес: 114 г.
+
+Происхождение: Бразилия.</description>
+    </offer>
+    <offer id="silver-obsidian" available="false">
+      <name>Обсидиан серебристый</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/collection.html</url>
+      <price>1555</price>
+      <count>0</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/silver-obsidian.jpg?v=1</picture>
+      <description>Продан. Экземпляр недоступен для заказа.
+
+Серебристый обсидиан — разновидность природного вулканического стекла, образующегося при быстром охлаждении лавы.
+
+Этот экземпляр отличается глубоким чёрным цветом, гладкой полированной поверхностью и деликатным серебристым отливом. При изменении угла освещения на камне проявляются мягкие серебристо-серые переливы, создающие ощущение глубины.
+
+Округлая форма галтовки подчёркивает естественную красоту вулканического стекла. Камень приятно держать в ладони, рассматривать при разном освещении и использовать в качестве предмета для созерцания.
+
+Длина: 7 см; Ширина: 5 см; Толщина: 2,5 см; Вес: 109 г.
+
+Происхождение: Мексика.</description>
+    </offer>
+    <offer id="staurolite-north-cross" available="false">
+      <name>Ставролит — крест Севера</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/collection.html</url>
+      <price>1888</price>
+      <count>0</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/staurolite-north-cross.jpg?v=1</picture>
+      <description>Продан. Экземпляр недоступен для заказа.
+
+Природный коллекционный ставролит с Кольского полуострова — каменный крест Севера.
+
+На светлой природной породе расположены тёмно-коричневые кристаллы, образующие выразительную крестообразную композицию. Контраст матрицы и кристаллов подчёркивает геометрию и фактуру экземпляра.
+
+Камень сохранил естественную форму, рельеф и структуру. Пересечение кристаллов создано природой в процессе формирования минерала.
+
+Длина: 7 см; Ширина: 6 см; Толщина: 1 см; Вес: 62 г.
+
+Происхождение: Кольский п-ов.</description>
+    </offer>
+    <offer id="pyrite-golden-geometry" available="false">
+      <name>Пирит «Золотая геометрия природы»</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/collection.html</url>
+      <price>1900</price>
+      <count>0</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/pyrite-golden-geometry.jpg?v=1</picture>
+      <description>Продан. Экземпляр недоступен для заказа.
+
+У этого кристалла ровные золотистые грани и небольшое углубление со сверкающими кристаллическими участками.
+
+Длина: 1,5 см; Ширина: 1,5 см; Высота: 1,5 см; Вес: 22 г.
+
+Происхождение: Испания.</description>
+    </offer>
+    <offer id="rock-crystal-heavenly-cloud" available="false">
+      <name>Горный хрусталь «Небесное облако»</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/collection.html</url>
+      <price>2444</price>
+      <count>0</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/rock-crystal-heavenly-cloud.jpg</picture>
+      <description>Продан. Экземпляр недоступен для заказа.
+
+Полированный шестигранный кристалл с облаковидным включением в верхней части.
+
+Высота: 7 см; Основание: 1,5 × 1,5 см; Вес: 48 г.</description>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>
