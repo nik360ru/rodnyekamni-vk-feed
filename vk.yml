@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-05 02:06">
+<yml_catalog date="2026-12-06 20:28">
   <shop>
     <name>Родные камни</name>
     <company>Родные камни</company>
@@ -697,6 +697,51 @@
 Полированный шестигранный кристалл с облаковидным включением в верхней части.
 
 Высота: 7 см; Основание: 1,5 × 1,5 см; Вес: 48 г.</description>
+    </offer>
+    <offer id="bracelet-nezhnost" available="true">
+      <name>Браслет «Нежность»</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/bracelets.html#bracelet-nezhnost</url>
+      <price>3333</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/bracelet-nezhnost.jpg</picture>
+      <description>Берилл, розовая яшма и розовый кварц. Нежная композиция в пастельных оттенках – символ женственности, чистоты чувств и зарождения любви.
+
+В символической трактовке берилл связывают с душевной гармонией, лёгкостью и очарованием; розовую яшму – с внутренней опорой, нежностью и эмоциональным равновесием; розовый кварц – с безусловной любовью, открытостью сердца и романтикой. Энергетический посыл – раскрытие женственности, притяжение любви, нежность и доверие миру.
+
+Размер браслета подбирается индивидуально при оформлении заказа.</description>
+    </offer>
+    <offer id="bracelet-taynoe-znanie" available="true">
+      <name>Браслет «Тайное знание»</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/bracelets.html#bracelet-taynoe-znanie</url>
+      <price>4555</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/bracelet-taynoe-znanie.jpg</picture>
+      <description>Сочетание четырёх природных камней, символизирующих защиту, мудрость и связь с высшим знанием.
+
+В традиционных представлениях обсидиан связывают с энергетической защитой и внутренней силой, яшму – с устойчивостью, заземлением и связью с энергией Земли, лабрадорит – с интуицией и скрытыми способностями, петерсит – с трансформацией, духовным познанием и ясностью сознания. Энергетический посыл – защита, обретение знаний, доверие своей интуиции и связь с высшим.
+
+Размер браслета подбирается индивидуально при оформлении заказа.</description>
+    </offer>
+    <offer id="bracelet-baltiyskaya-misteriya" available="true">
+      <name>Браслет «Балтийская мистерия»</name>
+      <vendor>Родные камни</vendor>
+      <url>https://rodnyekamni.ru/bracelets.html#bracelet-baltiyskaya-misteriya</url>
+      <price>11111</price>
+      <count>1</count>
+      <currencyId>RUR</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://rodnyekamni.ru/app/photos/bracelet-baltiyskaya-misteriya.jpg</picture>
+      <description>Авторский браслет, в котором соединились древняя память Земли, таинственность Балтики и сила природных стихий.
+
+В символике камней янтарь связывают с жизненной силой, теплом и процветанием; соколиный глаз – с защитой, интуицией и проницательностью; песочную яшму – с устойчивостью, заземлением и связью с природой; цитрин – с изобилием, созиданием и уверенностью. Основной энергетический посыл – внутренняя сила, раскрытие интуиции и притяжение благополучия.
+
+Размер браслета подбирается индивидуально при оформлении заказа.</description>
     </offer>
     </offers>
   </shop>
